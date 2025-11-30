@@ -1,0 +1,60 @@
+# Environment and secrets
+.env
+*.key
+config/secrets.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and data
+logs/
+*.log
+data/sessions/
+data/memory_bank/
+data/cache/
+*.db
+*.sqlite
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Testing
+.pytest_cache/
+htmlcov/
+.coverage
+tests/persist_test.py
+tests/test_research_volume.py
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary and dev files
+test_model.py
+check_python.py
+tools/pubmed_tool_real.py
+tools/mcp_tools.py
+*.md.backup
+DEPLOYMENT.md
+QUICKSTART.md
+RESEARCH_ENHANCEMENT.md
+SETUP_COMPLETE.md
+SUBMISSION_CHECKLIST.md
+VIDEO_SCRIPT.md
+Dockerfile
+setup.bat
+setup.sh
