@@ -1,6 +1,6 @@
 # 🏥 MedResearch AI - Medical Literature Research Assistant
 
----
+https://github.com/user-attachments/assets/34a434ba-c969-40f0-bb97-d788eadd1aa0
 
 ## 🎯 Problem Statement
 
